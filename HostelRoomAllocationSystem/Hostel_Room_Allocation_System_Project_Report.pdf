@@ -1,0 +1,1042 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R] /Count 8 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 1996 >>
+stream
+1.000 1.000 1.000 rg
+0 w
+1.000 1.000 1.000 RG
+0.0 0.0 595.0 842.0 re B
+0.080 0.160 0.290 rg
+0 w
+0.080 0.160 0.290 RG
+0.0 562.0 595.0 280.0 re B
+0.070 0.480 0.490 rg
+0 w
+0.070 0.480 0.490 RG
+40.0 790.0 54.0 4.0 re B
+0.760 0.880 0.960 rg
+BT /F2 11.0 Tf 40.0 755.0 Td (PROJECT REPORT) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 31.0 Tf 40.0 694.0 Td (HOSTEL ROOM) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 31.0 Tf 40.0 654.0 Td (ALLOCATION SYSTEM) Tj ET
+0.860 0.910 0.960 rg
+BT /F1 12.0 Tf 42.0 619.0 Td (Java console application | Design, workflow and testing) Tj ET
+0.750 0.840 0.920 rg
+BT /F1 9.0 Tf 42.0 586.0 Td (Prepared from the supplied project source code) Tj ET
+0.070 0.480 0.490 rg
+BT /F2 11.0 Tf 42.0 501.0 Td (PROJECT SUMMARY) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 12.0 Tf 42.0 474.0 Td (A menu-driven application for managing hostel rooms, registering student) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 12.0 Tf 42.0 456.0 Td (requests, allocating available rooms, prioritizing a waiting queue, searching by) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 12.0 Tf 42.0 438.0 Td (student ID, and saving data between runs.) Tj ET
+0.960 0.970 0.980 rg
+0.8 w
+0.840 0.880 0.920 RG
+42.0 287.0 510.0 103.0 re B
+0.360 0.410 0.470 rg
+BT /F2 8.5 Tf 58.0 365.5 Td (TECHNOLOGY) Tj ET
+0.080 0.160 0.290 rg
+BT /F2 11.0 Tf 58.0 345.0 Td (Java | Java Collections Framework | Plain-text file persistence) Tj ET
+0.360 0.410 0.470 rg
+BT /F2 8.5 Tf 58.0 318.5 Td (RUN COMMAND) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 10.0 Tf 58.0 300.0 Td (javac -d out src/*.java  then  java -cp out Main) Tj ET
+0.360 0.410 0.470 rg
+BT /F1 10.0 Tf 42.0 194.0 Td (Prepared for academic project documentation) Tj ET
+0.360 0.410 0.470 rg
+BT /F1 10.0 Tf 42.0 170.0 Td (Student: ______________________________) Tj ET
+0.360 0.410 0.470 rg
+BT /F1 10.0 Tf 42.0 146.0 Td (Course / Section: ______________________) Tj ET
+0.820 0.870 0.920 RG
+0.8 w 42.0 52.0 m 553.0 52.0 l S
+0.360 0.410 0.470 rg
+BT /F1 7.4 Tf 42.0 29.6 Td (HOSTEL ROOM ALLOCATION SYSTEM  |  PROJECT REPORT) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4861 >>
+stream
+0.080 0.160 0.290 rg
+0 w
+0.080 0.160 0.290 RG
+0.0 775.0 595.0 67.0 re B
+1.000 1.000 1.000 rg
+BT /F2 18.0 Tf 40.0 806.0 Td (1. Project Overview) Tj ET
+0.820 0.890 0.960 rg
+BT /F1 8.5 Tf 41.0 790.5 Td (Purpose, scope and high-level architecture) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 40.0 37.0 m 555.0 37.0 l S
+0.360 0.410 0.470 rg
+BT /F1 7.4 Tf 40.0 20.6 Td (HOSTEL ROOM ALLOCATION SYSTEM  |  PROJECT REPORT) Tj ET
+0.360 0.410 0.470 rg
+BT /F1 7.4 Tf 523.0 20.6 Td (PAGE 2) Tj ET
+0.080 0.160 0.290 rg
+BT /F2 14.0 Tf 42.0 740.0 Td (1.1 Problem statement) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 42.0 735.0 m 551.0 735.0 l S
+0.130 0.170 0.220 rg
+BT /F1 10.2 Tf 42.0 715.8 Td (Hostel room assignment needs a reliable way to track which rooms are occupied, record student) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 10.2 Tf 42.0 701.3 Td (requests, and decide who receives a room when capacity is limited. This project provides a) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 10.2 Tf 42.0 686.8 Td (small Java console system for those tasks.) Tj ET
+0.080 0.160 0.290 rg
+BT /F2 14.0 Tf 42.0 655.5 Td (1.2 Objectives) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 42.0 650.5 m 551.0 650.5 l S
+0.070 0.480 0.490 rg
+BT /F2 9.5 Tf 48.0 632.0 Td (- ) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.5 Tf 60.0 632.0 Td (Register hostel rooms and student room requests.) Tj ET
+0.070 0.480 0.490 rg
+BT /F2 9.5 Tf 48.0 615.6 Td (- ) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.5 Tf 60.0 615.6 Td (Assign a free room immediately; do not assign an occupied room.) Tj ET
+0.070 0.480 0.490 rg
+BT /F2 9.5 Tf 48.0 599.1 Td (- ) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.5 Tf 60.0 599.1 Td (When no room is free, queue the request by priority \(higher number first\).) Tj ET
+0.070 0.480 0.490 rg
+BT /F2 9.5 Tf 48.0 582.6 Td (- ) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.5 Tf 60.0 582.6 Td (After a room is vacated, assign it to the highest-priority waiting student.) Tj ET
+0.070 0.480 0.490 rg
+BT /F2 9.5 Tf 48.0 566.1 Td (- ) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.5 Tf 60.0 566.1 Td (Search student records, display room/queue status, and persist data on disk.) Tj ET
+0.080 0.160 0.290 rg
+BT /F2 14.0 Tf 42.0 537.1 Td (1.3 System architecture) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 42.0 532.1 m 551.0 532.1 l S
+0.920 0.950 0.980 rg
+1 w
+0.120 0.340 0.610 RG
+45.0 450.1 145.0 67.0 re B
+0.120 0.340 0.610 rg
+BT /F2 10.0 Tf 54.0 499.1 Td (Console interface) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 54.0 484.6 Td (Main menu; reads user input) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 54.0 473.6 Td (and displays results.) Tj ET
+0.920 0.950 0.980 rg
+1 w
+0.120 0.340 0.610 RG
+225.0 450.1 150.0 67.0 re B
+0.120 0.340 0.610 rg
+BT /F2 10.0 Tf 234.0 499.1 Td (Allocation service) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 234.0 484.6 Td (HostelAllocationSystem) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 234.0 473.6 Td (applies room and queue rules.) Tj ET
+0.920 0.950 0.980 rg
+1 w
+0.120 0.340 0.610 RG
+410.0 471.1 142.0 58.0 re B
+0.120 0.340 0.610 rg
+BT /F2 10.0 Tf 419.0 511.1 Td (Room registry) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 419.0 496.6 Td (LinkedHashMap<String, Room>) Tj ET
+0.920 0.950 0.980 rg
+1 w
+0.120 0.340 0.610 RG
+410.0 401.1 142.0 58.0 re B
+0.120 0.340 0.610 rg
+BT /F2 10.0 Tf 419.0 441.1 Td (Student registry) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 419.0 426.6 Td (HashMap<String, Student>) Tj ET
+0.920 0.950 0.980 rg
+1 w
+0.120 0.340 0.610 RG
+410.0 331.1 142.0 58.0 re B
+0.120 0.340 0.610 rg
+BT /F2 10.0 Tf 419.0 371.1 Td (Waiting requests) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 419.0 356.6 Td (PriorityQueue<Student>) Tj ET
+0.920 0.950 0.980 rg
+1 w
+0.120 0.340 0.610 RG
+225.0 351.1 150.0 57.0 re B
+0.120 0.340 0.610 rg
+BT /F2 10.0 Tf 234.0 390.1 Td (Storage file) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 234.0 375.6 Td (hostel_rooms.txt; loaded at) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 234.0 364.6 Td (start and saved on exit.) Tj ET
+0.120 0.340 0.610 RG
+1.2 w 190.0 483.1 m 225.0 483.1 l S
+0.120 0.340 0.610 RG
+1.2 w 225.0 483.1 m 219.6 480.5 l S
+0.120 0.340 0.610 RG
+1.2 w 225.0 483.1 m 219.6 485.7 l S
+0.120 0.340 0.610 RG
+1.2 w 375.0 493.1 m 410.0 502.1 l S
+0.120 0.340 0.610 RG
+1.2 w 410.0 502.1 m 405.4 498.2 l S
+0.120 0.340 0.610 RG
+1.2 w 410.0 502.1 m 404.1 503.3 l S
+0.120 0.340 0.610 RG
+1.2 w 375.0 478.1 m 410.0 434.1 l S
+0.120 0.340 0.610 RG
+1.2 w 410.0 434.1 m 404.6 436.7 l S
+0.120 0.340 0.610 RG
+1.2 w 410.0 434.1 m 408.7 440.0 l S
+0.120 0.340 0.610 RG
+1.2 w 375.0 465.1 m 410.0 365.1 l S
+0.120 0.340 0.610 RG
+1.2 w 410.0 365.1 m 405.8 369.3 l S
+0.120 0.340 0.610 RG
+1.2 w 410.0 365.1 m 410.7 371.1 l S
+0.120 0.340 0.610 RG
+1.2 w 300.0 450.1 m 300.0 408.1 l S
+0.120 0.340 0.610 RG
+1.2 w 300.0 408.1 m 297.4 413.5 l S
+0.120 0.340 0.610 RG
+1.2 w 300.0 408.1 m 302.6 413.5 l S
+0.360 0.410 0.470 rg
+BT /F1 8.8 Tf 45.0 297.3 Td (The application is a single-user command-line program; it does not use a database or web server.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 5694 >>
+stream
+0.080 0.160 0.290 rg
+0 w
+0.080 0.160 0.290 RG
+0.0 775.0 595.0 67.0 re B
+1.000 1.000 1.000 rg
+BT /F2 18.0 Tf 40.0 806.0 Td (2. Design and Data Structures) Tj ET
+0.820 0.890 0.960 rg
+BT /F1 8.5 Tf 41.0 790.5 Td (How the Java classes represent the hostel) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 40.0 37.0 m 555.0 37.0 l S
+0.360 0.410 0.470 rg
+BT /F1 7.4 Tf 40.0 20.6 Td (HOSTEL ROOM ALLOCATION SYSTEM  |  PROJECT REPORT) Tj ET
+0.360 0.410 0.470 rg
+BT /F1 7.4 Tf 523.0 20.6 Td (PAGE 3) Tj ET
+0.080 0.160 0.290 rg
+BT /F2 14.0 Tf 42.0 740.0 Td (2.1 Class responsibilities) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 42.0 735.0 m 551.0 735.0 l S
+0.920 0.950 0.980 rg
+1 w
+0.120 0.340 0.610 RG
+43.0 553.0 154.0 161.0 re B
+0.120 0.340 0.610 rg
+BT /F2 10.0 Tf 52.0 696.0 Td (Student) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 52.0 681.5 Td (Fields: id, name, priority.) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 52.0 670.5 Td (Validates non-empty ID/name) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 52.0 659.5 Td (and priority >= 1.) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 52.0 648.5 Td (Equality is based on student) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 52.0 637.5 Td (ID.) Tj ET
+0.920 0.950 0.980 rg
+1 w
+0.120 0.340 0.610 RG
+220.0 553.0 154.0 161.0 re B
+0.120 0.340 0.610 rg
+BT /F2 10.0 Tf 229.0 696.0 Td (Room) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 229.0 681.5 Td (Fields: roomNumber, occupant.) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 229.0 670.5 Td (assign\(\) succeeds only when) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 229.0 659.5 Td (empty.) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 229.0 648.5 Td (vacate\(\) clears the occupant.) Tj ET
+0.920 0.950 0.980 rg
+1 w
+0.120 0.340 0.610 RG
+397.0 553.0 155.0 161.0 re B
+0.120 0.340 0.610 rg
+BT /F2 10.0 Tf 406.0 696.0 Td (HostelAllocationSystem) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 406.0 681.5 Td (Owns rooms, students and) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 406.0 670.5 Td (waiting queue.) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 406.0 659.5 Td (Implements request, vacate,) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 406.0 648.5 Td (search, status, save and load.) Tj ET
+0.120 0.340 0.610 RG
+1.2 w 197.0 640.0 m 220.0 640.0 l S
+0.120 0.340 0.610 RG
+1.2 w 220.0 640.0 m 214.6 637.4 l S
+0.120 0.340 0.610 RG
+1.2 w 220.0 640.0 m 214.6 642.6 l S
+0.070 0.480 0.490 rg
+BT /F2 7.5 Tf 198.0 649.5 Td (occupant) Tj ET
+0.360 0.410 0.470 rg
+BT /F1 7.5 Tf 198.0 619.5 Td (0..1) Tj ET
+0.080 0.160 0.290 rg
+BT /F2 14.0 Tf 42.0 509.0 Td (2.2 Main collections) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 42.0 504.0 m 551.0 504.0 l S
+0.080 0.160 0.290 rg
+0.6 w
+0.810 0.850 0.900 RG
+44.0 461.0 101.0 27.0 re B
+1.000 1.000 1.000 rg
+BT /F2 8.5 Tf 49.0 471.5 Td (Data) Tj ET
+0.080 0.160 0.290 rg
+0.6 w
+0.810 0.850 0.900 RG
+145.0 461.0 185.0 27.0 re B
+1.000 1.000 1.000 rg
+BT /F2 8.5 Tf 150.0 471.5 Td (Java structure) Tj ET
+0.080 0.160 0.290 rg
+0.6 w
+0.810 0.850 0.900 RG
+330.0 461.0 221.0 27.0 re B
+1.000 1.000 1.000 rg
+BT /F2 8.5 Tf 335.0 471.5 Td (Purpose) Tj ET
+1.000 1.000 1.000 rg
+0.6 w
+0.810 0.850 0.900 RG
+44.0 412.0 101.0 49.0 re B
+0.130 0.170 0.220 rg
+BT /F1 8.3 Tf 49.0 444.7 Td (Rooms) Tj ET
+1.000 1.000 1.000 rg
+0.6 w
+0.810 0.850 0.900 RG
+145.0 412.0 185.0 49.0 re B
+0.130 0.170 0.220 rg
+BT /F1 8.3 Tf 150.0 444.7 Td (LinkedHashMap<String, Room>) Tj ET
+1.000 1.000 1.000 rg
+0.6 w
+0.810 0.850 0.900 RG
+330.0 412.0 221.0 49.0 re B
+0.130 0.170 0.220 rg
+BT /F1 8.3 Tf 335.0 444.7 Td (Room lookup while preserving insertion/display) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.3 Tf 335.0 434.7 Td (order.) Tj ET
+0.960 0.970 0.980 rg
+0.6 w
+0.810 0.850 0.900 RG
+44.0 363.0 101.0 49.0 re B
+0.130 0.170 0.220 rg
+BT /F1 8.3 Tf 49.0 395.7 Td (Students) Tj ET
+0.960 0.970 0.980 rg
+0.6 w
+0.810 0.850 0.900 RG
+145.0 363.0 185.0 49.0 re B
+0.130 0.170 0.220 rg
+BT /F1 8.3 Tf 150.0 395.7 Td (HashMap<String, Student>) Tj ET
+0.960 0.970 0.980 rg
+0.6 w
+0.810 0.850 0.900 RG
+330.0 363.0 221.0 49.0 re B
+0.130 0.170 0.220 rg
+BT /F1 8.3 Tf 335.0 395.7 Td (Find a student by ID.) Tj ET
+1.000 1.000 1.000 rg
+0.6 w
+0.810 0.850 0.900 RG
+44.0 314.0 101.0 49.0 re B
+0.130 0.170 0.220 rg
+BT /F1 8.3 Tf 49.0 346.7 Td (Waiting queue) Tj ET
+1.000 1.000 1.000 rg
+0.6 w
+0.810 0.850 0.900 RG
+145.0 314.0 185.0 49.0 re B
+0.130 0.170 0.220 rg
+BT /F1 8.3 Tf 150.0 346.7 Td (PriorityQueue<Student>) Tj ET
+1.000 1.000 1.000 rg
+0.6 w
+0.810 0.850 0.900 RG
+330.0 314.0 221.0 49.0 re B
+0.130 0.170 0.220 rg
+BT /F1 8.3 Tf 335.0 346.7 Td (Select the waiting request with greatest) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.3 Tf 335.0 336.7 Td (priority.) Tj ET
+0.080 0.160 0.290 rg
+BT /F2 14.0 Tf 42.0 265.0 Td (2.3 Allocation rules) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 42.0 260.0 m 551.0 260.0 l S
+0.130 0.170 0.220 rg
+BT /F1 9.4 Tf 44.0 241.6 Td (1. Room requests are rejected if the student ID is already registered.) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.4 Tf 44.0 226.6 Td (2. The first available room in insertion order is assigned immediately.) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.4 Tf 44.0 211.6 Td (3. If all rooms are occupied, the request enters the priority queue.) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.4 Tf 44.0 196.6 Td (4. On vacancy, the waiting student with the highest priority is selected.) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.4 Tf 44.0 181.6 Td (5. For equal priority values, the current comparator orders by student ID.) Tj ET
+1.000 0.970 0.900 rg
+0.8 w
+0.850 0.730 0.430 RG
+44.0 76.0 508.0 76.0 re B
+0.080 0.160 0.290 rg
+BT /F2 9.5 Tf 56.0 131.5 Td (Priority convention) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.8 Tf 56.0 113.2 Td (Enter a positive integer; a larger number means a more urgent request. Example: priority 9 is served ahead) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.8 Tf 56.0 101.2 Td (of priority 5.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 3997 >>
+stream
+0.080 0.160 0.290 rg
+0 w
+0.080 0.160 0.290 RG
+0.0 775.0 595.0 67.0 re B
+1.000 1.000 1.000 rg
+BT /F2 18.0 Tf 40.0 806.0 Td (3. Flowchart: Room Request) Tj ET
+0.820 0.890 0.960 rg
+BT /F1 8.5 Tf 41.0 790.5 Td (Decision flow implemented by requestRoom\(\)) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 40.0 37.0 m 555.0 37.0 l S
+0.360 0.410 0.470 rg
+BT /F1 7.4 Tf 40.0 20.6 Td (HOSTEL ROOM ALLOCATION SYSTEM  |  PROJECT REPORT) Tj ET
+0.360 0.410 0.470 rg
+BT /F1 7.4 Tf 523.0 20.6 Td (PAGE 4) Tj ET
+0.080 0.160 0.290 rg
+BT /F2 14.0 Tf 42.0 740.0 Td (3.1 Request processing) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 42.0 735.0 m 551.0 735.0 l S
+0.910 0.960 0.940 rg
+1 w
+0.120 0.450 0.310 RG
+236.0 688.0 108.0 28.0 re B
+0.120 0.450 0.310 rg
+BT /F2 9.0 Tf 277.8 699.0 Td (START) Tj ET
+0.920 0.950 0.980 rg
+1 w
+0.120 0.340 0.610 RG
+205.0 620.0 170.0 48.0 re B
+0.130 0.170 0.220 rg
+BT /F2 9.0 Tf 226.0 643.0 Td (Read ID, name, priority) Tj ET
+0.120 0.340 0.610 RG
+1.2 w 290.0 688.0 m 290.0 668.0 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 668.0 m 287.4 673.4 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 668.0 m 292.6 673.4 l S
+0.920 0.950 0.980 rg
+0.120 0.340 0.610 RG
+1 w 290.0 607.0 m 372.0 569.0 l 290.0 531.0 l 208.0 569.0 l h B
+0.130 0.170 0.220 rg
+BT /F2 8.5 Tf 243.8 563.5 Td (ID already registered?) Tj ET
+0.120 0.340 0.610 RG
+1.2 w 290.0 620.0 m 290.0 607.0 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 607.0 m 287.4 612.4 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 607.0 m 292.6 612.4 l S
+1.000 0.940 0.930 rg
+1 w
+0.670 0.220 0.200 RG
+48.0 538.0 124.0 54.0 re B
+0.670 0.220 0.200 rg
+BT /F2 8.2 Tf 60.0 564.8 Td (Show duplicate-ID error) Tj ET
+0.120 0.340 0.610 RG
+1.2 w 208.0 569.0 m 172.0 569.0 l S
+0.120 0.340 0.610 RG
+1.2 w 172.0 569.0 m 177.4 571.6 l S
+0.120 0.340 0.610 RG
+1.2 w 172.0 569.0 m 177.4 566.4 l S
+0.070 0.480 0.490 rg
+BT /F2 8.0 Tf 194.0 573.0 Td (YES) Tj ET
+0.120 0.340 0.610 RG
+1.2 w 290.0 531.0 m 290.0 498.0 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 498.0 m 287.4 503.4 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 498.0 m 292.6 503.4 l S
+0.070 0.480 0.490 rg
+BT /F2 8.0 Tf 294.0 518.5 Td (NO) Tj ET
+0.920 0.950 0.980 rg
+0.120 0.340 0.610 RG
+1 w 290.0 496.0 m 372.0 458.0 l 290.0 420.0 l 208.0 458.0 l h B
+0.130 0.170 0.220 rg
+BT /F2 8.5 Tf 248.0 452.5 Td (Free room available?) Tj ET
+0.910 0.960 0.940 rg
+1 w
+0.120 0.450 0.310 RG
+412.0 430.0 139.0 56.0 re B
+0.120 0.450 0.310 rg
+BT /F2 8.7 Tf 423.0 463.3 Td (Assign free room) Tj ET
+0.120 0.450 0.310 rg
+BT /F1 8.7 Tf 423.0 447.3 Td (and confirm) Tj ET
+0.120 0.340 0.610 RG
+1.2 w 372.0 458.0 m 412.0 458.0 l S
+0.120 0.340 0.610 RG
+1.2 w 412.0 458.0 m 406.6 455.4 l S
+0.120 0.340 0.610 RG
+1.2 w 412.0 458.0 m 406.6 460.6 l S
+0.070 0.480 0.490 rg
+BT /F2 8.0 Tf 396.0 462.0 Td (YES) Tj ET
+0.120 0.340 0.610 RG
+1.2 w 290.0 420.0 m 290.0 370.0 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 370.0 m 287.4 375.4 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 370.0 m 292.6 375.4 l S
+0.070 0.480 0.490 rg
+BT /F2 8.0 Tf 294.0 399.0 Td (NO) Tj ET
+0.920 0.950 0.980 rg
+1 w
+0.120 0.340 0.610 RG
+202.0 312.0 176.0 58.0 re B
+0.120 0.340 0.610 rg
+BT /F2 9.0 Tf 215.0 346.0 Td (Add student to) Tj ET
+0.120 0.340 0.610 rg
+BT /F2 9.0 Tf 215.0 330.0 Td (priority queue) Tj ET
+0.120 0.340 0.610 RG
+1.2 w 290.0 312.0 m 290.0 274.0 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 274.0 m 287.4 279.4 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 274.0 m 292.6 279.4 l S
+0.910 0.960 0.940 rg
+1 w
+0.120 0.450 0.310 RG
+236.0 246.0 108.0 28.0 re B
+0.120 0.450 0.310 rg
+BT /F2 9.0 Tf 282.6 257.0 Td (END) Tj ET
+0.960 0.970 0.980 rg
+0.7 w
+0.840 0.880 0.920 RG
+43.0 81.0 509.0 120.0 re B
+0.080 0.160 0.290 rg
+BT /F2 10.0 Tf 57.0 177.0 Td (Important behavior) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.1 Tf 57.0 155.9 Td (A waiting student is stored in the priority queue only when there is no free room at request time.) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.1 Tf 57.0 141.9 Td (Requests are not re-ordered by priority until a room becomes available; already assigned occupants) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.1 Tf 57.0 127.9 Td (are not displaced.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 4307 >>
+stream
+0.080 0.160 0.290 rg
+0 w
+0.080 0.160 0.290 RG
+0.0 775.0 595.0 67.0 re B
+1.000 1.000 1.000 rg
+BT /F2 18.0 Tf 40.0 806.0 Td (4. Flowchart: Vacating a Room) Tj ET
+0.820 0.890 0.960 rg
+BT /F1 8.5 Tf 41.0 790.5 Td (Vacancy handling, lookup and persistence) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 40.0 37.0 m 555.0 37.0 l S
+0.360 0.410 0.470 rg
+BT /F1 7.4 Tf 40.0 20.6 Td (HOSTEL ROOM ALLOCATION SYSTEM  |  PROJECT REPORT) Tj ET
+0.360 0.410 0.470 rg
+BT /F1 7.4 Tf 523.0 20.6 Td (PAGE 5) Tj ET
+0.080 0.160 0.290 rg
+BT /F2 14.0 Tf 42.0 740.0 Td (4.1 Vacate and reassign flow) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 42.0 735.0 m 551.0 735.0 l S
+0.910 0.960 0.940 rg
+1 w
+0.120 0.450 0.310 RG
+236.0 689.0 108.0 28.0 re B
+0.120 0.450 0.310 rg
+BT /F2 9.0 Tf 277.8 700.0 Td (START) Tj ET
+0.920 0.950 0.980 rg
+1 w
+0.120 0.340 0.610 RG
+205.0 625.0 170.0 45.0 re B
+0.130 0.170 0.220 rg
+BT /F2 9.0 Tf 228.0 645.0 Td (Enter room number) Tj ET
+0.120 0.340 0.610 RG
+1.2 w 290.0 689.0 m 290.0 670.0 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 670.0 m 287.4 675.4 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 670.0 m 292.6 675.4 l S
+0.920 0.950 0.980 rg
+0.120 0.340 0.610 RG
+1 w 290.0 610.0 m 373.0 572.0 l 290.0 534.0 l 207.0 572.0 l h B
+0.130 0.170 0.220 rg
+BT /F2 8.5 Tf 237.5 566.5 Td (Room exists and occupied?) Tj ET
+0.120 0.340 0.610 RG
+1.2 w 290.0 625.0 m 290.0 610.0 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 610.0 m 287.4 615.4 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 610.0 m 292.6 615.4 l S
+1.000 0.940 0.930 rg
+1 w
+0.670 0.220 0.200 RG
+48.0 543.0 129.0 53.0 re B
+0.670 0.220 0.200 rg
+BT /F2 8.6 Tf 59.0 573.4 Td (Show room error) Tj ET
+0.670 0.220 0.200 rg
+BT /F1 7.8 Tf 59.0 559.2 Td (\(unknown / empty\)) Tj ET
+0.120 0.340 0.610 RG
+1.2 w 207.0 572.0 m 177.0 572.0 l S
+0.120 0.340 0.610 RG
+1.2 w 177.0 572.0 m 182.4 574.6 l S
+0.120 0.340 0.610 RG
+1.2 w 177.0 572.0 m 182.4 569.4 l S
+0.070 0.480 0.490 rg
+BT /F2 8.0 Tf 196.0 576.0 Td (NO) Tj ET
+0.120 0.340 0.610 RG
+1.2 w 290.0 534.0 m 290.0 502.0 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 502.0 m 287.4 507.4 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 502.0 m 292.6 507.4 l S
+0.070 0.480 0.490 rg
+BT /F2 8.0 Tf 294.0 522.0 Td (YES) Tj ET
+0.920 0.950 0.980 rg
+1 w
+0.120 0.340 0.610 RG
+207.0 458.0 166.0 44.0 re B
+0.120 0.340 0.610 rg
+BT /F2 9.0 Tf 233.0 478.0 Td (Mark room empty) Tj ET
+0.120 0.340 0.610 RG
+1.2 w 290.0 458.0 m 290.0 427.0 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 427.0 m 287.4 432.4 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 427.0 m 292.6 432.4 l S
+0.920 0.950 0.980 rg
+0.120 0.340 0.610 RG
+1 w 290.0 425.0 m 373.0 387.0 l 290.0 349.0 l 207.0 387.0 l h B
+0.130 0.170 0.220 rg
+BT /F2 8.5 Tf 241.7 381.5 Td (Waiting request exists?) Tj ET
+0.120 0.340 0.610 RG
+1.2 w 207.0 387.0 m 170.0 387.0 l S
+0.120 0.340 0.610 RG
+1.2 w 170.0 387.0 m 175.4 389.6 l S
+0.120 0.340 0.610 RG
+1.2 w 170.0 387.0 m 175.4 384.4 l S
+0.070 0.480 0.490 rg
+BT /F2 8.0 Tf 192.5 391.0 Td (NO) Tj ET
+0.960 0.970 0.980 rg
+0.7 w
+0.840 0.880 0.920 RG
+50.0 362.0 120.0 48.0 re B
+0.130 0.170 0.220 rg
+BT /F2 8.5 Tf 60.0 386.5 Td (Leave room) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 60.0 372.5 Td (available) Tj ET
+0.120 0.340 0.610 RG
+1.2 w 290.0 349.0 m 290.0 313.0 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 313.0 m 287.4 318.4 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 313.0 m 292.6 318.4 l S
+0.070 0.480 0.490 rg
+BT /F2 8.0 Tf 294.0 335.0 Td (YES) Tj ET
+0.910 0.960 0.940 rg
+1 w
+0.120 0.450 0.310 RG
+205.0 259.0 170.0 54.0 re B
+0.120 0.450 0.310 rg
+BT /F2 8.5 Tf 217.0 289.5 Td (Remove highest-priority) Tj ET
+0.120 0.450 0.310 rg
+BT /F2 8.5 Tf 217.0 273.5 Td (request; assign room) Tj ET
+0.120 0.340 0.610 RG
+1.2 w 290.0 259.0 m 290.0 226.0 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 226.0 m 287.4 231.4 l S
+0.120 0.340 0.610 RG
+1.2 w 290.0 226.0 m 292.6 231.4 l S
+0.910 0.960 0.940 rg
+1 w
+0.120 0.450 0.310 RG
+236.0 198.0 108.0 28.0 re B
+0.120 0.450 0.310 rg
+BT /F2 9.0 Tf 282.6 209.0 Td (END) Tj ET
+0.080 0.160 0.290 rg
+BT /F2 14.0 Tf 42.0 148.0 Td (4.2 Save/load lifecycle) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 42.0 143.0 m 551.0 143.0 l S
+0.130 0.170 0.220 rg
+BT /F1 9.2 Tf 44.0 125.8 Td (At startup, Main loads hostel_rooms.txt when it exists. Choosing Save or Exit writes room records,) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.2 Tf 44.0 111.8 Td (student records, and waiting student IDs. The text file is stored in the current working directory.) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 3840 >>
+stream
+0.080 0.160 0.290 rg
+0 w
+0.080 0.160 0.290 RG
+0.0 775.0 595.0 67.0 re B
+1.000 1.000 1.000 rg
+BT /F2 18.0 Tf 40.0 806.0 Td (5. Step-by-Step User Guide) Tj ET
+0.820 0.890 0.960 rg
+BT /F1 8.5 Tf 41.0 790.5 Td (Compile, launch, configure and operate the program) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 40.0 37.0 m 555.0 37.0 l S
+0.360 0.410 0.470 rg
+BT /F1 7.4 Tf 40.0 20.6 Td (HOSTEL ROOM ALLOCATION SYSTEM  |  PROJECT REPORT) Tj ET
+0.360 0.410 0.470 rg
+BT /F1 7.4 Tf 523.0 20.6 Td (PAGE 6) Tj ET
+0.080 0.160 0.290 rg
+BT /F2 14.0 Tf 42.0 740.0 Td (5.1 Compile and start) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 42.0 735.0 m 551.0 735.0 l S
+0.070 0.480 0.490 rg
+0 w
+0.070 0.480 0.490 RG
+45.0 695.0 23.0 23.0 re B
+1.000 1.000 1.000 rg
+BT /F2 9.0 Tf 52.0 704.0 Td (1) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.2 Tf 80.0 704.8 Td (Open PowerShell in the project folder.) Tj ET
+0.070 0.480 0.490 rg
+0 w
+0.070 0.480 0.490 RG
+45.0 666.0 23.0 23.0 re B
+1.000 1.000 1.000 rg
+BT /F2 9.0 Tf 52.0 675.0 Td (2) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.2 Tf 80.0 675.8 Td (Compile: javac -d out src/*.java) Tj ET
+0.070 0.480 0.490 rg
+0 w
+0.070 0.480 0.490 RG
+45.0 637.0 23.0 23.0 re B
+1.000 1.000 1.000 rg
+BT /F2 9.0 Tf 52.0 646.0 Td (3) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.2 Tf 80.0 646.8 Td (Run: java -cp out Main) Tj ET
+0.070 0.480 0.490 rg
+0 w
+0.070 0.480 0.490 RG
+45.0 608.0 23.0 23.0 re B
+1.000 1.000 1.000 rg
+BT /F2 9.0 Tf 52.0 617.0 Td (4) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.2 Tf 80.0 617.8 Td (Select menu option 1 and add rooms \(for example H101 and H102\).) Tj ET
+0.070 0.480 0.490 rg
+0 w
+0.070 0.480 0.490 RG
+45.0 579.0 23.0 23.0 re B
+1.000 1.000 1.000 rg
+BT /F2 9.0 Tf 52.0 588.0 Td (5) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.2 Tf 80.0 588.8 Td (Choose option 2 to submit a student ID, name and positive priority.) Tj ET
+0.070 0.480 0.490 rg
+0 w
+0.070 0.480 0.490 RG
+45.0 550.0 23.0 23.0 re B
+1.000 1.000 1.000 rg
+BT /F2 9.0 Tf 52.0 559.0 Td (6) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.2 Tf 80.0 559.8 Td (Use option 5 to review room occupancy and the waiting queue.) Tj ET
+0.070 0.480 0.490 rg
+0 w
+0.070 0.480 0.490 RG
+45.0 521.0 23.0 23.0 re B
+1.000 1.000 1.000 rg
+BT /F2 9.0 Tf 52.0 530.0 Td (7) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.2 Tf 80.0 530.8 Td (Use option 3 to vacate an occupied room; a queued student is assigned automatically.) Tj ET
+0.070 0.480 0.490 rg
+0 w
+0.070 0.480 0.490 RG
+45.0 492.0 23.0 23.0 re B
+1.000 1.000 1.000 rg
+BT /F2 9.0 Tf 52.0 501.0 Td (8) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.2 Tf 80.0 501.8 Td (Use option 4 to search by student ID. Option 6 saves; option 7 saves and exits.) Tj ET
+0.080 0.160 0.290 rg
+BT /F2 14.0 Tf 42.0 465.0 Td (5.2 Example session) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 42.0 460.0 m 551.0 460.0 l S
+0.960 0.970 0.980 rg
+0.7 w
+0.840 0.880 0.920 RG
+44.0 264.0 507.0 185.0 re B
+0.130 0.170 0.220 rg
+BT /F1 8.8 Tf 58.0 426.2 Td (Add rooms H101 and H102.) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.8 Tf 58.0 402.2 Td (Request Aman \(ST100\), priority 5 -> first available room assigned.) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.8 Tf 58.0 378.2 Td (Request Riya \(ST200\), priority 9 -> second available room assigned.) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.8 Tf 58.0 354.2 Td (Request Dev \(ST300\), priority 3 -> no room; added to queue.) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.8 Tf 58.0 330.2 Td (Vacate H101 -> Dev is assigned \(only student waiting\).) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.8 Tf 58.0 306.2 Td (Search ST999 -> Student ST999 not found.) Tj ET
+1.000 0.970 0.900 rg
+0.8 w
+0.850 0.730 0.430 RG
+44.0 167.0 507.0 80.0 re B
+0.080 0.160 0.290 rg
+BT /F2 9.5 Tf 57.0 225.5 Td (Queue priority example) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.8 Tf 57.0 206.2 Td (If both Riya \(priority 9\) and Aman \(priority 5\) are waiting when a room is vacated, Riya is selected) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.8 Tf 57.0 194.2 Td (first.) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 3396 >>
+stream
+0.080 0.160 0.290 rg
+0 w
+0.080 0.160 0.290 RG
+0.0 775.0 595.0 67.0 re B
+1.000 1.000 1.000 rg
+BT /F2 18.0 Tf 40.0 806.0 Td (6. Test Cases and Expected Results) Tj ET
+0.820 0.890 0.960 rg
+BT /F1 8.5 Tf 41.0 790.5 Td (Manual acceptance tests aligned with the assignment brief) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 40.0 37.0 m 555.0 37.0 l S
+0.360 0.410 0.470 rg
+BT /F1 7.4 Tf 40.0 20.6 Td (HOSTEL ROOM ALLOCATION SYSTEM  |  PROJECT REPORT) Tj ET
+0.360 0.410 0.470 rg
+BT /F1 7.4 Tf 523.0 20.6 Td (PAGE 7) Tj ET
+0.080 0.160 0.290 rg
+BT /F2 14.0 Tf 42.0 740.0 Td (6.1 Test scenarios) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 42.0 735.0 m 551.0 735.0 l S
+1.000 1.000 1.000 rg
+0.8 w
+0.820 0.870 0.920 RG
+44.0 576.0 507.0 140.0 re B
+0.920 0.950 0.980 rg
+0.7 w
+0.120 0.340 0.610 RG
+44.0 690.0 507.0 26.0 re B
+0.080 0.160 0.290 rg
+BT /F2 9.4 Tf 55.0 699.6 Td (TC-01 | Normal request) Tj ET
+0.360 0.410 0.470 rg
+BT /F2 7.7 Tf 56.0 671.3 Td (INPUT / ACTION) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.8 Tf 56.0 657.2 Td (Add an available room. Request for Aman with a valid ID and normal priority.) Tj ET
+0.360 0.410 0.470 rg
+BT /F2 7.7 Tf 56.0 641.3 Td (EXPECTED OUTPUT) Tj ET
+0.120 0.450 0.310 rg
+BT /F2 8.8 Tf 56.0 627.2 Td (Room is assigned to Aman and the room is shown as occupied.) Tj ET
+1.000 1.000 1.000 rg
+0.8 w
+0.820 0.870 0.920 RG
+44.0 423.0 507.0 140.0 re B
+0.920 0.950 0.980 rg
+0.7 w
+0.120 0.340 0.610 RG
+44.0 537.0 507.0 26.0 re B
+0.080 0.160 0.290 rg
+BT /F2 9.4 Tf 55.0 546.6 Td (TC-02 | No room available) Tj ET
+0.360 0.410 0.470 rg
+BT /F2 7.7 Tf 56.0 518.3 Td (INPUT / ACTION) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.8 Tf 56.0 504.2 Td (Occupy H101 and H102, then submit another valid request.) Tj ET
+0.360 0.410 0.470 rg
+BT /F2 7.7 Tf 56.0 488.3 Td (EXPECTED OUTPUT) Tj ET
+0.120 0.450 0.310 rg
+BT /F2 8.8 Tf 56.0 474.2 Td (No room available; request is added to the priority queue.) Tj ET
+1.000 1.000 1.000 rg
+0.8 w
+0.820 0.870 0.920 RG
+44.0 270.0 507.0 140.0 re B
+0.920 0.950 0.980 rg
+0.7 w
+0.120 0.340 0.610 RG
+44.0 384.0 507.0 26.0 re B
+0.080 0.160 0.290 rg
+BT /F2 9.4 Tf 55.0 393.6 Td (TC-03 | Student not found) Tj ET
+0.360 0.410 0.470 rg
+BT /F2 7.7 Tf 56.0 365.3 Td (INPUT / ACTION) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.8 Tf 56.0 351.2 Td (Search for ST999 when that ID has not been registered.) Tj ET
+0.360 0.410 0.470 rg
+BT /F2 7.7 Tf 56.0 335.3 Td (EXPECTED OUTPUT) Tj ET
+0.120 0.450 0.310 rg
+BT /F2 8.8 Tf 56.0 321.2 Td (Student ST999 not found.) Tj ET
+1.000 1.000 1.000 rg
+0.8 w
+0.820 0.870 0.920 RG
+44.0 117.0 507.0 140.0 re B
+0.920 0.950 0.980 rg
+0.7 w
+0.120 0.340 0.610 RG
+44.0 231.0 507.0 26.0 re B
+0.080 0.160 0.290 rg
+BT /F2 9.4 Tf 55.0 240.6 Td (TC-04 | Priority after vacancy) Tj ET
+0.360 0.410 0.470 rg
+BT /F2 7.7 Tf 56.0 212.3 Td (INPUT / ACTION) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.8 Tf 56.0 198.2 Td (With both rooms occupied, queue Aman at normal priority and Riya at higher priority. Vacate one room.) Tj ET
+0.360 0.410 0.470 rg
+BT /F2 7.7 Tf 56.0 182.3 Td (EXPECTED OUTPUT) Tj ET
+0.120 0.450 0.310 rg
+BT /F2 8.8 Tf 56.0 168.2 Td (Riya receives the vacated room before Aman.) Tj ET
+0.960 0.970 0.980 rg
+0.7 w
+0.840 0.880 0.920 RG
+44.0 52.0 507.0 37.0 re B
+0.130 0.170 0.220 rg
+BT /F1 8.2 Tf 54.0 71.8 Td (TC-04 requires both requests to be waiting before the vacancy. The app does not preempt students already assigned) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.2 Tf 54.0 61.8 Td (rooms.) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 4035 >>
+stream
+0.080 0.160 0.290 rg
+0 w
+0.080 0.160 0.290 RG
+0.0 775.0 595.0 67.0 re B
+1.000 1.000 1.000 rg
+BT /F2 18.0 Tf 40.0 806.0 Td (7. Persistence, Limitations and Conclusion) Tj ET
+0.820 0.890 0.960 rg
+BT /F1 8.5 Tf 41.0 790.5 Td (Data format, validation notes and possible next steps) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 40.0 37.0 m 555.0 37.0 l S
+0.360 0.410 0.470 rg
+BT /F1 7.4 Tf 40.0 20.6 Td (HOSTEL ROOM ALLOCATION SYSTEM  |  PROJECT REPORT) Tj ET
+0.360 0.410 0.470 rg
+BT /F1 7.4 Tf 523.0 20.6 Td (PAGE 8) Tj ET
+0.080 0.160 0.290 rg
+BT /F2 14.0 Tf 42.0 740.0 Td (7.1 Saved data format) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 42.0 735.0 m 551.0 735.0 l S
+0.130 0.170 0.220 rg
+BT /F1 9.5 Tf 44.0 715.5 Td (The application writes three labeled sections to hostel_rooms.txt. Room lines contain room number and) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.5 Tf 44.0 701.5 Td (occupant ID. Student lines contain ID, name and priority. Waiting lines contain student IDs.) Tj ET
+0.960 0.970 0.980 rg
+0.7 w
+0.840 0.880 0.920 RG
+45.0 547.0 505.0 115.0 re B
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 60.0 641.5 Td (ROOMS) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 60.0 627.5 Td (H101,ST100) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 60.0 613.5 Td (H102,) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 60.0 599.5 Td (STUDENTS) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 60.0 585.5 Td (ST100,Aman,5) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 60.0 571.5 Td (WAITING) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.5 Tf 60.0 557.5 Td (ST300) Tj ET
+0.080 0.160 0.290 rg
+BT /F2 14.0 Tf 42.0 507.0 Td (7.2 Current implementation notes) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 42.0 502.0 m 551.0 502.0 l S
+0.070 0.480 0.490 rg
+BT /F2 8.9 Tf 48.0 483.1 Td (- ) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.9 Tf 60.0 483.1 Td (Priority is a positive integer; larger values represent greater urgency.) Tj ET
+0.070 0.480 0.490 rg
+BT /F2 8.9 Tf 48.0 464.5 Td (- ) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.9 Tf 60.0 464.5 Td (Equal-priority requests are currently ordered by student ID, not request time. If the assignment strictly) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.9 Tf 60.0 451.8 Td (requires first-in-first-out ties, add an arrival sequence to the queue comparator.) Tj ET
+0.070 0.480 0.490 rg
+BT /F2 8.9 Tf 48.0 433.2 Td (- ) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.9 Tf 60.0 433.2 Td (The assignment brief mentions a linked list for assignments; this implementation stores the occupant) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.9 Tf 60.0 420.5 Td (directly on each Room object and keeps students in a HashMap.) Tj ET
+0.070 0.480 0.490 rg
+BT /F2 8.9 Tf 48.0 401.9 Td (- ) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.9 Tf 60.0 401.9 Td (Data uses comma-separated text without escaping commas in names or IDs. Names and IDs should not contain) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.9 Tf 60.0 389.3 Td (commas.) Tj ET
+0.070 0.480 0.490 rg
+BT /F2 8.9 Tf 48.0 370.6 Td (- ) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.9 Tf 60.0 370.6 Td (The program does not pre-create H101/H102; add rooms with menu option 1 on first run. Saved rooms are) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.9 Tf 60.0 358.0 Td (loaded on later runs.) Tj ET
+0.070 0.480 0.490 rg
+BT /F2 8.9 Tf 48.0 339.4 Td (- ) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.9 Tf 60.0 339.4 Td (This is a local, single-user console tool; there is no authentication, database, or concurrent-user) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 8.9 Tf 60.0 326.7 Td (support.) Tj ET
+0.080 0.160 0.290 rg
+BT /F2 14.0 Tf 42.0 295.0 Td (7.3 Conclusion) Tj ET
+0.820 0.870 0.920 RG
+0.7 w 42.0 290.0 m 551.0 290.0 l S
+0.130 0.170 0.220 rg
+BT /F1 9.3 Tf 44.0 270.7 Td (The project demonstrates object-oriented modeling, Java collections, priority-based room allocation,) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.3 Tf 44.0 256.7 Td (input validation, student lookup, status reporting, and basic file persistence. The included test cases) Tj ET
+0.130 0.170 0.220 rg
+BT /F1 9.3 Tf 44.0 242.7 Td (exercise the main operational paths and priority-based reassignment.) Tj ET
+0.070 0.480 0.490 rg
+BT /F2 8.2 Tf 44.0 57.8 Td (END OF REPORT) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+xref
+0 21
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000169 00000 n 
+0000000239 00000 n 
+0000000314 00000 n 
+0000002361 00000 n 
+0000002497 00000 n 
+0000007409 00000 n 
+0000007545 00000 n 
+0000013290 00000 n 
+0000013427 00000 n 
+0000017476 00000 n 
+0000017614 00000 n 
+0000021973 00000 n 
+0000022111 00000 n 
+0000026003 00000 n 
+0000026141 00000 n 
+0000029589 00000 n 
+0000029727 00000 n 
+0000033814 00000 n 
+trailer
+<< /Size 21 /Root 1 0 R >>
+startxref
+33952
+%%EOF
